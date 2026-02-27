@@ -33,7 +33,8 @@ export default function Home() {
           </h1>
 
           <p className="mt-4 max-w-3xl text-lg">
-            The Islamabad administration has made M-Tag mandatory for
+            The Islamabad administration has made{" "}
+            <a href="https://mtagbikeislamabad.pk">M-Tag </a> mandatory for
             <strong>
               {" "}
               every motorcycle entering or traveling inside Islamabad

@@ -12,8 +12,9 @@ export default function Page() {
 
       <p className="leading-7 text-gray-700 mb-4">
         Islamabad's Excise Department reports that over 2,000 motorcycles have
-        already been registered in the second phase of the M-Tag campaign. As
-        the February 28 deadline approaches, registration centers are witnessing
+        already been registered in the second phase of the{" "}
+        <a href="https://mtagbikeislamabad.pk">M-Tag </a> campaign. As the
+        February 28 deadline approaches, registration centers are witnessing
         increased footfall.
       </p>
 

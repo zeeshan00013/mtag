@@ -131,11 +131,7 @@ export default function Navbar() {
               {lang === "EN" ? "Deadline" : "ڈیڈ لائن"}
             </Link>
           </li>
-          <li>
-            <Link href="/faq" onClick={() => setOpen(false)}>
-              {lang === "EN" ? "FAQs" : "سوالات"}
-            </Link>
-          </li>
+
           <li>
             <Link href="/news-updates" onClick={() => setOpen(false)}>
               {lang === "EN" ? "News" : "خبریں"}
