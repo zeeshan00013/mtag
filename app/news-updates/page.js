@@ -2,7 +2,7 @@ export const metadata = {
   title: "M-Tag Latest News & Updates | Islamabad 2026",
   description:
     "Read the latest updates about Islamabad's M-Tag enforcement campaign, registration progress, and official announcements.",
-  alternates: { canonical: "https://yourdomain.com/news-updates" },
+  alternates: { canonical: "https://mtagbikeislamabad.pk/news-updates" },
 };
 
 export default function Page() {

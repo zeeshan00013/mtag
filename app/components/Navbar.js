@@ -14,67 +14,63 @@ export default function Navbar() {
   };
 
   return (
-    <nav className="bg-green-700 text-white sticky top-0 z-50 shadow">
+    <nav className="bg-green-100 text-white sticky top-0 z-50 shadow">
       <div className="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
         {/* LOGO */}
         <Link href="/" className="font-extrabold text-2xl tracking-wide">
           <Image
-            src="/logo.webp" // <-- place your logo inside /public folder
+            src="/mtag.png" // <-- place your logo inside /public folder
             alt="MTAG Islamabad Logo"
-            className="w-52 h-10 object-contain"
-            width={300}
-            height={300}
+            className=" object-contain"
+            width={200}
+            height={200}
           />
         </Link>
 
         {/* DESKTOP MENU */}
         <div className="hidden md:flex items-center gap-8">
-          <ul className="flex gap-8 text-sm font-semibold">
+          <ul className="flex gap-8 text-sm font-semibold text-green-800">
             <li>
-              <Link href="/" className="hover:text-gray-200">
+              <Link href="/" className="hover:text-green-600">
                 {lang === "EN" ? "Home" : "ہوم"}
               </Link>
             </li>
             <li>
-              <Link href="/what-is-mtag" className="hover:text-gray-200">
+              <Link href="/what-is-mtag" className="hover:text-green-600">
                 {lang === "EN" ? "What is M-Tag?" : "ایم ٹیگ کیا ہے؟"}
               </Link>
             </li>
             <li>
-              <Link href="/mtag-requirements" className="hover:text-gray-200">
+              <Link href="/mtag-requirements" className="hover:text-green-600">
                 {lang === "EN" ? "Requirements" : "ضروریات"}
               </Link>
             </li>
             <li>
-              <Link href="/how-to-apply" className="hover:text-gray-200">
+              <Link href="/how-to-apply" className="hover:text-green-600">
                 {lang === "EN" ? "How to Apply" : "درخواست کا طریقہ"}
               </Link>
             </li>
             <li>
-              <Link href="/centers" className="hover:text-gray-200">
+              <Link href="/centers" className="hover:text-green-600">
                 {lang === "EN" ? "Centers" : "سینٹرز"}
               </Link>
             </li>
             <li>
               <Link
                 href="/deadline-enforcement"
-                className="hover:text-gray-200"
+                className="hover:text-green-600"
               >
                 {lang === "EN" ? "Deadline" : "ڈیڈ لائن"}
               </Link>
             </li>
+
             <li>
-              <Link href="/faq" className="hover:text-gray-200">
-                {lang === "EN" ? "FAQs" : "سوالات"}
-              </Link>
-            </li>
-            <li>
-              <Link href="/news-updates" className="hover:text-gray-200">
+              <Link href="/news-updates" className="hover:text-green-600">
                 {lang === "EN" ? "News" : "خبریں"}
               </Link>
             </li>
             <li>
-              <Link href="/contact" className="hover:text-gray-200">
+              <Link href="/contact" className="hover:text-green-600">
                 {lang === "EN" ? "Contact" : "رابطہ"}
               </Link>
             </li>

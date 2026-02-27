@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 import {
   FaMotorcycle,
@@ -174,6 +175,15 @@ export default function Home() {
           <li>how to avoid rejection,</li>
           <li>and how enforcement will be carried out.</li>
         </ul>
+        <div>
+          <Image
+            src="/banner_1.webp" // <-- place your logo inside /public folder
+            alt="MTAG Islamabad Registration"
+            className="mt-10"
+            width={1000}
+            height={500}
+          />
+        </div>
       </section>
 
       {/* FEATURE CARDS (Green & White Theme) */}
@@ -504,6 +514,16 @@ export default function Home() {
           <li>11:00 AM – 1:30 PM</li>
           <li>5:00 PM – closing time</li>
         </ul>
+
+        <div>
+          <Image
+            src="/banner_3.webp" // <-- place your logo inside /public folder
+            alt="MTAG Bike Islamabad Online Checker"
+            className="mt-10"
+            width={1000}
+            height={500}
+          />
+        </div>
       </section>
       <section className="max-w-6xl mx-auto mt-16 px-4 mb-24">
         <h2 className="text-3xl font-bold mb-4 bg-green-700 text-white p-3 rounded">

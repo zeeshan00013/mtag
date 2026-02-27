@@ -1,42 +1,55 @@
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
+
 export const metadata = {
   title: "MTAG Islamabad – Motorcycle M-Tag Registration Portal 2026",
   description:
-    "Get complete information about motorcycle M-Tag registration in Islamabad. Deadline February 28, 2026. Learn how to apply, required documents, centers, FAQs & updates.",
+    "Get complete information about motorcycle M-Tag registration in Islamabad. Final deadline February 28, 2026. Learn how to apply, required documents, registration centers, FAQs, and latest MTAG enforcement updates.",
   keywords: [
     "MTAG Islamabad",
-    "Motorcycle M-Tag",
-    "Islamabad M-Tag 2026",
-    "How to get M-Tag",
-    "M-Tag registration",
+    "Motorcycle M-Tag Islamabad",
+    "M-Tag registration 2026",
+    "Islamabad bike M-Tag",
+    "How to apply for M-Tag",
+    "M-Tag requirements",
+    "M-Tag deadline 2026",
+    "mtagbikeislamabad.pk",
   ],
+
+  metadataBase: new URL("https://mtagbikeislamabad.pk"),
+
   openGraph: {
-    title: "MTAG Islamabad – Official Motorcycle Tagging Information",
+    title: "MTAG Islamabad – Official Motorcycle M-Tag Registration Guide",
     description:
-      "Step-by-step guide for Islamabad motorcycle M-Tag registration. Avoid fines and enforcement.",
-    url: "https://www.yourdomain.com",
-    siteName: "MTAG Islamabad Portal",
+      "Step-by-step instructions for motorcycle M-Tag registration in Islamabad. Avoid fines, verification problems, and enforcement issues.",
+    url: "https://mtagbikeislamabad.pk",
+    siteName: "MTAG Islamabad – Official Portal",
     images: [
       {
         url: "/banner.jpg",
         width: 1200,
         height: 630,
-        alt: "MTAG Islamabad",
+        alt: "MTAG Islamabad Portal",
       },
     ],
     locale: "en_US",
     type: "website",
   },
 
+  twitter: {
+    card: "summary_large_image",
+    title: "MTAG Islamabad – Motorcycle Registration Portal 2026",
+    description:
+      "Your complete guide to motorcycle M-Tag registration in Islamabad. Deadline February 28, 2026.",
+    images: ["/banner_1.webp"],
+    site: "@mtagbikeislamabad",
+  },
+
   alternates: {
-    canonical: "https://www.yourdomain.com",
+    canonical: "https://mtagbikeislamabad.pk",
   },
 };
-
-import "./globals.css";
-import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
 
 export default function RootLayout({ children }) {
   return (

@@ -2,7 +2,9 @@ export const metadata = {
   title: "M-Tag Deadline & Enforcement | Islamabad 2026 Regulations",
   description:
     "Learn about the February 28 M-Tag deadline and what enforcement actions will begin across Islamabad starting March 1, 2026. Complete compliance guidelines for all motorcycle riders.",
-  alternates: { canonical: "https://yourdomain.com/deadline-enforcement" },
+  alternates: {
+    canonical: "https://mtagbikeislamabad.pk/deadline-enforcement",
+  },
 };
 
 export default function Page() {

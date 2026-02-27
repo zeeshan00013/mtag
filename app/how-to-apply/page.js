@@ -2,7 +2,7 @@ export const metadata = {
   title: "How to Apply for M-Tag | Step-by-Step Registration Guide",
   description:
     "Complete guide on how to apply for your motorcycle M-Tag in Islamabad. Includes step-by-step instructions, documentation requirements, verification rules, and activation details.",
-  alternates: { canonical: "https://yourdomain.com/how-to-apply" },
+  alternates: { canonical: "https://mtagbikeislamabad.pk/how-to-apply" },
 };
 
 export default function Page() {

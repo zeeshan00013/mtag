@@ -2,7 +2,7 @@ export const metadata = {
   title: "Contact MTAG Islamabad | Support & Helpline",
   description:
     "Contact the MTAG Islamabad support team for assistance, queries, complaints, and motorcycle registration guidance. Find helpline numbers, email details, and support center information.",
-  alternates: { canonical: "https://yourdomain.com/contact" },
+  alternates: { canonical: "https://mtagbikeislamabad.pk/contact" },
 };
 
 export default function Page() {

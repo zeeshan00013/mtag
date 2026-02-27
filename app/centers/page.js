@@ -2,7 +2,7 @@ export const metadata = {
   title: "M-Tag Centers in Islamabad | Locations & Timings",
   description:
     "Find all official M-Tag registration centers in Islamabad with locations, timings, services, peak hours, and tips to avoid long queues.",
-  alternates: { canonical: "https://yourdomain.com/centers" },
+  alternates: { canonical: "https://mtagbikeislamabad.pk/centers" },
 };
 
 export default function Page() {
