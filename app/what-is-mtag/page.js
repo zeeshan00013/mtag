@@ -2,7 +2,7 @@ export const metadata = {
   title: "What is M-Tag? | Islamabad Motorcycle Electronic Tagging System",
   description:
     "A complete explanation of what M-Tag is, why Islamabad made it mandatory for motorcycles, how it works, and how it strengthens citywide digital security.",
-  alternates: { canonical: "https://mtagbikeislamabad.pk/what-is-mtag" },
+  alternates: { canonical: "https://www.mtagbikeislamabad.pk/what-is-mtag" },
 };
 
 export default function Page() {

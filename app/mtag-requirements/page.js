@@ -2,7 +2,9 @@ export const metadata = {
   title: "M-Tag Requirements | Documents Needed for Motorcycle M-Tag",
   description:
     "Complete list of documents, eligibility rules, verification guidelines, and legal requirements needed to apply for motorcycle M-Tag registration in Islamabad.",
-  alternates: { canonical: "https://mtagbikeislamabad.pk/mtag-requirements" },
+  alternates: {
+    canonical: "https://www.mtagbikeislamabad.pk/mtag-requirements",
+  },
 };
 
 export default function Page() {

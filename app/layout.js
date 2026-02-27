@@ -17,13 +17,13 @@ export const metadata = {
     "mtagbikeislamabad.pk",
   ],
 
-  metadataBase: new URL("https://mtagbikeislamabad.pk"),
+  metadataBase: new URL("https://www.mtagbikeislamabad.pk/"),
 
   openGraph: {
     title: "MTAG Islamabad – Official Motorcycle M-Tag Registration Guide",
     description:
       "Step-by-step instructions for motorcycle M-Tag registration in Islamabad. Avoid fines, verification problems, and enforcement issues.",
-    url: "https://mtagbikeislamabad.pk",
+    url: "https://www.mtagbikeislamabad.pk/",
     siteName: "MTAG Islamabad – Official Portal",
     images: [
       {
@@ -47,7 +47,7 @@ export const metadata = {
   },
 
   alternates: {
-    canonical: "https://mtagbikeislamabad.pk",
+    canonical: "https://www.mtagbikeislamabad.pk/",
   },
 };
 
@@ -55,7 +55,10 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
-        <meta name="google-site-verification" content="atm9feOM2vW5lSxZ-xK7awwBRUk-BBgyfivHnmOEzlg" />
+        <meta
+          name="google-site-verification"
+          content="atm9feOM2vW5lSxZ-xK7awwBRUk-BBgyfivHnmOEzlg"
+        />
       </head>
       <body className="bg-gray-50 text-gray-900">
         <Navbar />
