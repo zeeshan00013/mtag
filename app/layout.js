@@ -54,6 +54,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <head>
+        <meta name="google-site-verification" content="atm9feOM2vW5lSxZ-xK7awwBRUk-BBgyfivHnmOEzlg" />
+      </head>
       <body className="bg-gray-50 text-gray-900">
         <Navbar />
         <main className="max-w-6xl mx-auto px-4 py-8">{children}</main>
