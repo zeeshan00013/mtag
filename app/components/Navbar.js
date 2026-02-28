@@ -4,14 +4,22 @@ import { useState } from "react";
 import Link from "next/link";
 import { IoMenu, IoClose } from "react-icons/io5";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
-  const [lang, setLang] = useState("EN"); // EN | UR
+  const [lang, setLang] = useState("EN");
+  const pathname = usePathname(); // <-- detect active route
 
   const toggleLang = () => {
     setLang(lang === "EN" ? "UR" : "EN");
   };
+
+  // ACTIVE LINK CLASS
+  const isActive = (href) =>
+    pathname === href
+      ? "border-b-2 border-yellow-400 pb-1"
+      : "hover:border-b-2 hover:border-green-600 pb-1 border-0";
 
   return (
     <nav className="bg-green-100 text-white sticky top-0 z-50 shadow">
@@ -19,67 +27,75 @@ export default function Navbar() {
         {/* LOGO */}
         <Link href="/" className="font-extrabold text-2xl tracking-wide">
           <Image
-            src="/mtag.png" // <-- place your logo inside /public folder
+            src="/mtag.png"
             alt="MTAG Islamabad Logo"
-            className=" object-contain"
+            className="object-contain"
             width={200}
             height={200}
           />
         </Link>
 
-        {/* DESKTOP MENU */}
-        <div className="hidden md:flex items-center gap-8">
-          <ul className="flex gap-8 text-sm font-semibold text-green-800">
-            <li>
-              <Link href="/" className="hover:text-green-600">
-                {lang === "EN" ? "Home" : "ہوم"}
-              </Link>
+        <div className="hidden md:flex items-start gap-8">
+          <ul className="flex flex-wrap gap-x-8 gap-y-3 text-xl font-semibold text-green-800 leading-normal">
+            <li className={isActive("/")}>
+              <Link href="/">{lang === "EN" ? "Home" : "ہوم"}</Link>
             </li>
-            <li>
-              <Link href="/what-is-mtag" className="hover:text-green-600">
+
+            <li className={isActive("/what-is-mtag")}>
+              <Link href="/what-is-mtag">
                 {lang === "EN" ? "What is M-Tag?" : "ایم ٹیگ کیا ہے؟"}
               </Link>
             </li>
-            <li>
-              <Link href="/mtag-requirements" className="hover:text-green-600">
+
+            <li className={isActive("/mtag-requirements")}>
+              <Link href="/mtag-requirements">
                 {lang === "EN" ? "Requirements" : "ضروریات"}
               </Link>
             </li>
-            <li>
-              <Link href="/how-to-apply" className="hover:text-green-600">
+
+            <li className={isActive("/how-to-apply")}>
+              <Link href="/how-to-apply">
                 {lang === "EN" ? "How to Apply" : "درخواست کا طریقہ"}
               </Link>
             </li>
-            <li>
-              <Link href="/centers" className="hover:text-green-600">
+
+            <li className={isActive("/centers")}>
+              <Link href="/centers">
                 {lang === "EN" ? "Centers" : "سینٹرز"}
               </Link>
             </li>
-            <li>
-              <Link
-                href="/deadline-enforcement"
-                className="hover:text-green-600"
-              >
+
+            <li className={isActive("/deadline-enforcement")}>
+              <Link href="/deadline-enforcement">
                 {lang === "EN" ? "Deadline" : "ڈیڈ لائن"}
               </Link>
             </li>
 
-            <li>
-              <Link href="/news-updates" className="hover:text-green-600">
+            <li className={isActive("/news-updates")}>
+              <Link href="/news-updates">
                 {lang === "EN" ? "News" : "خبریں"}
               </Link>
             </li>
-            <li>
-              <Link href="/contact" className="hover:text-green-600">
-                {lang === "EN" ? "Contact" : "رابطہ"}
+
+            <li
+              className={isActive(
+                "/e-challan-check-online-psca-verification-2026",
+              )}
+            >
+              <Link href="/e-challan-check-online-psca-verification-2026">
+                {lang === "EN" ? "Punjab E-Challan" : "پنجاب ای چالان"}
               </Link>
+            </li>
+
+            <li className={isActive("/contact")}>
+              <Link href="/contact">{lang === "EN" ? "Contact" : "رابطہ"}</Link>
             </li>
           </ul>
 
           {/* LANGUAGE SWITCHER */}
           <button
             onClick={toggleLang}
-            className="bg-white text-green-700 px-3 py-1 rounded font-bold shadow hover:bg-gray-100 transition"
+            className="bg-white text-green-700 px-3 py-1 rounded font-bold shadow hover:bg-gray-100 transition cursor-pointer"
           >
             {lang === "EN" ? "اردو" : "EN"}
           </button>
@@ -88,7 +104,7 @@ export default function Navbar() {
         {/* MOBILE MENU TOGGLE */}
         <button
           onClick={() => setOpen(!open)}
-          className="md:hidden text-white text-3xl focus:outline-none"
+          className="md:hidden text-green-900 text-3xl focus:outline-none"
         >
           {open ? <IoClose /> : <IoMenu />}
         </button>
@@ -101,43 +117,62 @@ export default function Navbar() {
         }`}
       >
         <ul className="flex flex-col space-y-4 px-6 text-base font-semibold">
-          <li>
+          <li className={isActive("/")}>
             <Link href="/" onClick={() => setOpen(false)}>
               {lang === "EN" ? "Home" : "ہوم"}
             </Link>
           </li>
-          <li>
+
+          <li className={isActive("/what-is-mtag")}>
             <Link href="/what-is-mtag" onClick={() => setOpen(false)}>
               {lang === "EN" ? "What is M-Tag?" : "ایم ٹیگ کیا ہے؟"}
             </Link>
           </li>
-          <li>
+
+          <li className={isActive("/mtag-requirements")}>
             <Link href="/mtag-requirements" onClick={() => setOpen(false)}>
               {lang === "EN" ? "Requirements" : "ضروریات"}
             </Link>
           </li>
-          <li>
+
+          <li className={isActive("/how-to-apply")}>
             <Link href="/how-to-apply" onClick={() => setOpen(false)}>
               {lang === "EN" ? "How to Apply" : "درخواست کا طریقہ"}
             </Link>
           </li>
-          <li>
+
+          <li className={isActive("/centers")}>
             <Link href="/centers" onClick={() => setOpen(false)}>
               {lang === "EN" ? "Centers" : "سینٹرز"}
             </Link>
           </li>
-          <li>
+
+          <li className={isActive("/deadline-enforcement")}>
             <Link href="/deadline-enforcement" onClick={() => setOpen(false)}>
               {lang === "EN" ? "Deadline" : "ڈیڈ لائن"}
             </Link>
           </li>
 
-          <li>
+          <li className={isActive("/news-updates")}>
             <Link href="/news-updates" onClick={() => setOpen(false)}>
               {lang === "EN" ? "News" : "خبریں"}
             </Link>
           </li>
-          <li>
+
+          <li
+            className={isActive(
+              "/e-challan-check-online-psca-verification-2026",
+            )}
+          >
+            <Link
+              href="/e-challan-check-online-psca-verification-2026"
+              onClick={() => setOpen(false)}
+            >
+              {lang === "EN" ? "Punjab E-Challan" : "پنجاب ای چالان"}
+            </Link>
+          </li>
+
+          <li className={isActive("/contact")}>
             <Link href="/contact" onClick={() => setOpen(false)}>
               {lang === "EN" ? "Contact" : "رابطہ"}
             </Link>
