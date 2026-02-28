@@ -52,7 +52,6 @@
     <priority>0.80</priority>
   </url>
 
-
   <!-- News Updates -->
   <url>
     <loc>https://mtagbikeislamabad.pk/news-updates</loc>
@@ -60,7 +59,13 @@
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
-
+ <url>
+    <loc>https://mtagbikeislamabad.pk/e-challan-check-online-psca-verification-2026
+</loc>
+    <lastmod>2026-01-03</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
   <!-- Contact -->
   <url>
     <loc>https://mtagbikeislamabad.pk/contact</loc>
