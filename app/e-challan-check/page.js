@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata = {
   title: "Punjab E-Challan Check Service | Online Traffic Verification 2026",
   description:
-    "Check and verify Punjab E-Challans online. Explore a complete human-friendly guide to PSCA traffic violations, ANPR detection, fine payments, dispute resolution, city-wise challan details, safety practices, and the future of digital enforcement in Punjab.",
+    "Check and verify Punjab E-Challans online. Explore a completeguide to PSCA traffic violations, ANPR detection, fine payments, dispute resolution, city-wise challan details",
   keywords: [
     "Punjab E-Challan",
     "E-Challan Check",
