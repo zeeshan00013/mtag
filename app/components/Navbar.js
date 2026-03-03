@@ -77,12 +77,8 @@ export default function Navbar() {
               </Link>
             </li>
 
-            <li
-              className={isActive(
-                "/e-challan-check-online-psca-verification-2026",
-              )}
-            >
-              <Link href="/e-challan-check-online-psca-verification-2026">
+            <li className={isActive("/e-challan-check")}>
+              <Link href="/e-challan-check">
                 {lang === "EN" ? "Punjab E-Challan" : "پنجاب ای چالان"}
               </Link>
             </li>
@@ -159,15 +155,8 @@ export default function Navbar() {
             </Link>
           </li>
 
-          <li
-            className={isActive(
-              "/e-challan-check-online-psca-verification-2026",
-            )}
-          >
-            <Link
-              href="/e-challan-check-online-psca-verification-2026"
-              onClick={() => setOpen(false)}
-            >
+          <li className={isActive("/e-challan-check")}>
+            <Link href="/e-challan-check" onClick={() => setOpen(false)}>
               {lang === "EN" ? "Punjab E-Challan" : "پنجاب ای چالان"}
             </Link>
           </li>

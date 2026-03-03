@@ -1,6 +1,5 @@
 import Image from "next/image";
-import FAQ from "./components/FAQ";
-import SearchForm from "./components/SearchForm";
+import Link from "next/link";
 
 export const metadata = {
   title: "Punjab E-Challan Check Service | Online Traffic Verification 2026",
@@ -16,8 +15,7 @@ export const metadata = {
     "Punjab Safe Cities Authority Challan",
   ],
   alternates: {
-    canonical:
-      "https://www.mtagbikeislamabad.pk/e-challan-check-online-psca-verification-2026",
+    canonical: "https://www.mtagbikeislamabad.pk/e-challan-check",
   },
 };
 
@@ -44,7 +42,40 @@ export default function Page() {
           </p>
         </div>
       </section>
-      <SearchForm />
+      <section className="bg-green-700 text-white p-6 rounded-xl mt-10 shadow-lg">
+        <h2 className="text-3xl font-bold">Check Your Punjab E-Challan</h2>
+        <p className="text-white/90 mt-2">
+          Enter your vehicle details below to verify pending traffic fines.
+        </p>
+
+        <form className="mt-6 space-y-4">
+          <div>
+            <label className="block font-semibold mb-1">Vehicle Number</label>
+            <input
+              type="text"
+              placeholder="ABC-1234"
+              className="w-full px-4 py-3 rounded-lg text-white focus:outline-0 border-1 border-amber-200"
+            />
+          </div>
+
+          <div>
+            <label className="block font-semibold mb-1">CNIC (13 digits)</label>
+            <input
+              type="number"
+              placeholder="3510212345671"
+              className="w-full px-4 py-3 rounded-lg text-white focus:outline-0 border-1 border-amber-200"
+            />
+          </div>
+
+          <Link
+            href={"https://www.mtagbikeislamabad.pk"}
+            type="submit"
+            className="bg-yellow-500 text-green-700 px-6 py-3 rounded-lg font-bold hover:bg-gray-100 mt-5"
+          >
+            Check Now
+          </Link>
+        </form>
+      </section>{" "}
       <section className="mt-14">
         <h2 className="text-3xl font-bold bg-green-700 text-white px-4 py-2 rounded">
           City-Wise Challan Monitoring Map (Punjab)
@@ -72,7 +103,6 @@ export default function Page() {
           Multan, Sialkot, Gujranwala, and more.
         </p>
       </section>
-
       {/* MAIN CONTENT */}
       <div className="max-w-6xl mx-auto px-4 py-10 space-y-12">
         {/* SECTION 1 — Evolution of E-Challan */}
@@ -350,7 +380,42 @@ export default function Page() {
           </ul>
         </section>
 
-        <FAQ />
+        <section className="bg-green-700 text-white p-6 rounded-xl mt-10 shadow-lg">
+          <h2 className="text-3xl font-bold">Check Your Punjab E-Challan</h2>
+          <p className="text-white/90 mt-2">
+            Enter your vehicle details below to verify pending traffic fines.
+          </p>
+
+          <form className="mt-6 space-y-4">
+            <div>
+              <label className="block font-semibold mb-1">Vehicle Number</label>
+              <input
+                type="text"
+                placeholder="ABC-1234"
+                className="w-full px-4 py-3 rounded-lg text-white focus:outline-0 border-1 border-amber-200"
+              />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">
+                CNIC (13 digits)
+              </label>
+              <input
+                type="number"
+                placeholder="3510212345671"
+                className="w-full px-4 py-3 rounded-lg text-white focus:outline-0 border-1 border-amber-200"
+              />
+            </div>
+
+            <Link
+              href={"https://www.mtagbikeislamabad.pk"}
+              type="submit"
+              className="bg-yellow-500 text-green-700 px-6 py-3 rounded-lg font-bold hover:bg-gray-100 mt-5"
+            >
+              Check Now
+            </Link>
+          </form>
+        </section>
         {/* SECTION 14 — Conclusion */}
         <section>
           <h2 className="text-3xl font-bold bg-green-700 text-white px-4 py-2 rounded">
