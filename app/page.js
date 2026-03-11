@@ -64,6 +64,9 @@ export default function Home() {
           deliveries, education, office jobs, and personal travel. But the new
           mandatory motorcycle **M-Tag requirement** has created confusion,
           especially for riders unfamiliar with digital verification systems.
+          <a href="https://goldskill.net/zh-88-game">ZH88</a> Game is an online
+          platform where people can play fun and exciting games while earning
+          real money.
         </p>
 
         <p className="text-gray-800 leading-8 mb-4">
@@ -133,7 +136,7 @@ export default function Home() {
 
         <p className="text-gray-800 leading-8 mb-4">
           The Islamabad motorcycle M-Tag initiative is not just a random rule.
-          It is part of the federal capital’s **advanced digital security plan**
+          It is part of the federal capital’s **advanced digital security plan**{" "}
           that aims to track, monitor, and verify all motorcycles entering major
           zones of Islamabad. Over the past few years, motorcycles have become
           the most commonly used transport for:
