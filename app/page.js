@@ -57,22 +57,32 @@ export default function Home() {
         <h2 className="text-3xl font-bold mb-4 bg-green-700 text-white p-3 rounded">
           Helping Motorcyclists Understand a Compulsory System in Simple Words
         </h2>
-
         <p className="text-gray-800 leading-8 mb-4">
           Every day, more than **250,000 motorcycles** travel between Rawalpindi
           and Islamabad. Riders use motorcycles for professional work,
           deliveries, education, office jobs, and personal travel. But the new
           mandatory motorcycle **M-Tag requirement** has created confusion,
           especially for riders unfamiliar with digital verification systems.
-          <a href="https://goldskill.net/zh-88-game">ZH88</a> Game is an online
-          platform where people can play fun and exciting games while earning
-          real money.
+          <a
+            href="https://goldskill.net/zh-88-game"
+            className="underline text-blue-400 m-1"
+          >
+            ZH88
+          </a>{" "}
+          Game is an online platform where people can play fun and exciting
+          games while earning real money.{" "}
+          <a
+            href="https://wee999.pk/tekk-buzz-game/"
+            className="underline text-blue-400 m-1"
+          >
+            Done999 Game
+          </a>{" "}
+          is becoming popular game it supports local payment methods,
         </p>
 
         <p className="text-gray-800 leading-8 mb-4">
           Many riders still don't know:
         </p>
-
         <ul className="list-disc list-inside leading-8 text-gray-800">
           <li>Why the M-Tag is required</li>
           <li>How motorcycle verification works</li>
@@ -81,18 +91,15 @@ export default function Home() {
           <li>Why motorcycles may get rejected</li>
           <li>What happens after March 1 enforcement</li>
         </ul>
-
         <p className="text-gray-800 leading-8 mt-4">
           This website explains everything in simple words so riders:
         </p>
-
         <ul className="list-disc list-inside leading-8 text-gray-800">
           <li>avoid unnecessary panic at police & Excise check posts,</li>
           <li>prevent last-minute mistakes during registration,</li>
           <li>save time by knowing the correct procedure,</li>
           <li>and stop relying on agents, middlemen, and false information.</li>
         </ul>
-
         <p className="text-gray-800 leading-8 mt-4">
           The information here is written after careful research, interviews
           with Excise officials, and analysis of government enforcement
