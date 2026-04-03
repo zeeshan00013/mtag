@@ -77,7 +77,8 @@ export default function Home() {
           >
             Done999 Game
           </a>{" "}
-          is becoming popular game it supports local payment methods,
+          is becoming popular game it supports local payment methods,{" "}
+          <a href="https://apkamazon.com.pk/y111-apk/">388 win game</a>
         </p>
 
         <p className="text-gray-800 leading-8 mb-4">
