@@ -64,10 +64,10 @@ export default function Home() {
           mandatory motorcycle **M-Tag requirement** has created confusion,
           especially for riders unfamiliar with digital verification systems.
           <a
-            href="https://goldskill.net/zh-88-game"
+            href="https://n7.com.pk/jabibet-game/"
             className="underline text-blue-400 m-1"
           >
-            ZH88
+            75PAK
           </a>{" "}
           Game is an online platform where people can play fun and exciting
           games while earning real money.{" "}
