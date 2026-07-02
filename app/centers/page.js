@@ -16,7 +16,8 @@ export default function Page() {
       <p className="leading-8 text-gray-800 mb-6">
         To manage the large flow of motorcyclists entering and traveling inside
         the federal capital, the Islamabad Excise & Taxation Department has
-        established multiple **M-Tag facilitation centers** across the city.
+        established multiple **M-Tag facilitation centers** across the city.{" "}
+        <a href="https://rc777.com.pk/">RC777</a>
         These centers are equipped with digital verification systems, RFID
         installation counters, and dedicated staff to make the process smooth,
         fast, and fully transparent.
