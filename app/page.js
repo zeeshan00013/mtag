@@ -21,7 +21,7 @@ export default function Home() {
     <div className="">
       {/* HERO SECTION */}
       <section
-        className="relative bg-green-700 text-white py-16 px-6 rounded-xl shadow-lg bg-no-repeat bg-bottom bg-contain"
+        className="relative bg-green-400 text-white py-16 px-6 rounded-xl shadow-lg bg-no-repeat bg-bottom bg-contain"
         style={{ backgroundImage: "url('/banner_2.webp')" }}
       >
         <div className="max-w-6xl mx-auto relative z-10">
