@@ -1,36 +1,21 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# MTag Bike Islamabad
 
-## Getting Started
+Independent guide to e-challan checks (Punjab & Islamabad) and M-Tag registration. Next.js 16 (App Router), Tailwind v4.
 
-First, run the development server:
+## Editing content
+- **Pages:** `content/pages/*.js` (guides), `content/cities/*.js` (city pages), `content/blog/*.js` (posts), `content/site/*.js` (about/legal).
+  Each file is a plain object: `title`, `description`, `h1`, `intro`, `sections`, `faqs`, `related`. Text uses a mini-markdown
+  (`**bold**`, `[link](/path)`, `- lists`, `1. steps`, `| tables |`, `> note`). Shared widgets: `{{steps}}`, `{{portalButtons}}`,
+  `{{vehicleHelper}}`, `{{map}}`, `{{centers}}`, `{{helpline}}`.
+- **Official links & helplines:** `lib/officialLinks.js`. Use `href: null` / `number: null` until verified.
+- **Site settings (email, WhatsApp, author, last-updated date):** `lib/site.js`.
+- **Menu, breadcrumbs, sitemap:** `lib/routes.js`. Add new pages there.
+- **M-Tag centres:** `lib/mtagCenters.js`.
+- **Images:** `node scripts/generate-images.mjs` regenerates the 1200×630 WebP cards in `public/images/`.
+  Real screenshots go in `public/images/screenshots/` (file names are listed in the hub page's `howTo` steps).
+- **Redirects:** `next.config.mjs`.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Search the repo for `TODO(owner)` to see what still needs verifying.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Commands
+`npm run dev` · `npm run build` · `npm run lint`

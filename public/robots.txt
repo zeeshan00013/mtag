@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://mtagbikeislamabad.pk/sitemap.xml

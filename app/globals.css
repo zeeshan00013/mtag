@@ -1,1 +1,124 @@
 @import "tailwindcss";
+
+:root {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  font-family: var(--font-sans);
+}
+
+/* Long-form content styles (all guide pages) */
+@layer components {
+  .content {
+    font-size: 17px;
+    line-height: 1.75;
+    color: #1e293b;
+  }
+  .content h1 {
+    font-size: clamp(1.75rem, 1.2rem + 2.4vw, 2.5rem);
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: #052e16;
+  }
+  .content h2 {
+    margin-top: 2.5rem;
+    margin-bottom: 0.75rem;
+    font-size: 1.5rem;
+    line-height: 1.3;
+    font-weight: 800;
+    color: #14532d;
+    letter-spacing: -0.01em;
+  }
+  .content h3 {
+    margin-top: 1.75rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #0f172a;
+  }
+  .content p {
+    margin: 0.85rem 0;
+  }
+  .content .lead p:first-child {
+    font-size: 1.1rem;
+  }
+  .content ul,
+  .content ol {
+    margin: 0.85rem 0;
+    padding-left: 1.4rem;
+  }
+  .content ul {
+    list-style: disc;
+  }
+  .content ol {
+    list-style: decimal;
+  }
+  .content li {
+    margin: 0.35rem 0;
+  }
+  .content li::marker {
+    color: #15803d;
+  }
+  .content strong {
+    color: #0f172a;
+  }
+  .content .link {
+    color: #15803d;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .content .link:hover {
+    color: #166534;
+  }
+  .content .byline {
+    margin-top: 0.75rem;
+    font-size: 0.875rem;
+    color: #64748b;
+  }
+  .content .byline a {
+    color: #15803d;
+    text-decoration: underline;
+  }
+  .content .note {
+    margin: 1.25rem 0;
+    border-left: 4px solid #16a34a;
+    background: #f0fdf4;
+    border-radius: 0 0.75rem 0.75rem 0;
+    padding: 0.85rem 1rem;
+  }
+  .content .table-wrap {
+    margin: 1.25rem 0;
+    overflow-x: auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    background: #fff;
+  }
+  .content table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+  .content th {
+    background: #f0fdf4;
+    color: #14532d;
+    text-align: left;
+    font-weight: 700;
+    padding: 0.65rem 0.85rem;
+    white-space: nowrap;
+  }
+  .content td {
+    padding: 0.65rem 0.85rem;
+    border-top: 1px solid #e2e8f0;
+    vertical-align: top;
+  }
+  .faq summary::-webkit-details-marker {
+    display: none;
+  }
+}

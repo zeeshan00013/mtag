@@ -1,122 +1,68 @@
-"use client";
-
-import Image from "next/image";
 import Link from "next/link";
+import Logo from "./Logo";
+import Disclaimer from "./Disclaimer";
+import { SITE } from "@/lib/site";
+import { ROUTES } from "@/lib/routes";
 
-const Footer = () => {
+const COLS = [
+  {
+    title: "E-Challan",
+    links: ["/e-challan-check", "/bike-challan-check", "/car-challan-check", "/punjab-e-challan-check", "/islamabad-e-challan-check", "/ai-camera-challan", "/motorway-challan-check", "/challan-fines-list"],
+  },
+  {
+    title: "By city",
+    links: ["/e-challan-check/lahore", "/e-challan-check/rawalpindi", "/e-challan-check/faisalabad", "/e-challan-check/multan", "/e-challan-check/sialkot"],
+  },
+  {
+    title: "M-Tag",
+    links: ["/what-is-m-tag", "/m-tag-registration", "/mtag-requirements", "/m-tag-centers", "/m-tag-helpline", "/m-tag-recharge", "/deadline-enforcement", "/news-updates"],
+  },
+  {
+    title: "Site",
+    links: ["/blog", "/about", "/contact", "/privacy-policy", "/disclaimer", "/terms"],
+  },
+];
+
+export default function Footer() {
   return (
-    <footer className="bg-green-100 text-green-800 pt-12 pb-6 mt-16">
-      <div className="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-10">
-        {/* LOGO + ABOUT */}
-        <div>
-          <Link href="/" className="font-extrabold text-2xl tracking-wide">
-            <Image
-              src="/mtag.png" // <-- place your logo inside /public folder
-              alt="MTAG Islamabad Logo"
-              className=" object-contain"
-              width={200}
-              height={200}
-            />
-          </Link>
-          <h2 className="text-2xl font-extrabold tracking-wide">
-            MTAG Islamabad
-          </h2>
-          <p className="mt-4 leading-7 ">
-            MTAG Islamabad is a dedicated information portal created to help
-            motorcycle riders understand the complete M-Tag system, registration
-            requirements, deadlines, enforcement rules, and official updates.
-            <br />
-            <br />
-            Our goal is to simplify the process and provide verified information
-            so every rider can register without confusion, delays, or
-            misinformation.
-          </p>
+    <footer className="mt-16 border-t border-slate-200 bg-white">
+      <div className="mx-auto max-w-6xl px-4 py-10">
+        <div className="grid gap-8 md:grid-cols-[1.3fr_repeat(4,1fr)]">
+          <div>
+            <Logo />
+            <p className="mt-4 text-sm leading-6 text-slate-600">
+              A free, independent guide that explains how to check and pay e-challans and how M-Tag
+              registration works, in simple words. We link you to the official government portals.
+            </p>
+            <p className="mt-3 text-sm text-slate-600">
+              Email:{" "}
+              <a href={`mailto:${SITE.email}`} className="text-green-700 underline">
+                {SITE.email}
+              </a>
+            </p>
+          </div>
+          {COLS.map((c) => (
+            <nav key={c.title} aria-label={c.title}>
+              <h2 className="text-sm font-bold uppercase tracking-wide text-slate-900">{c.title}</h2>
+              <ul className="mt-3 space-y-2 text-sm">
+                {c.links.map((l) => (
+                  <li key={l}>
+                    <Link href={l} className="text-slate-600 hover:text-green-700 hover:underline">
+                      {ROUTES[l].label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ))}
         </div>
-
-        {/* QUICK LINKS */}
-        <div>
-          <h3 className="text-xl font-extrabold mb-4">Quick Links</h3>
-          <ul className="space-y-3 text-green-800">
-            <li>
-              <Link href="/" className="hover:text-green-600">
-                Home
-              </Link>
-            </li>
-            <li>
-              <Link href="/what-is-mtag" className="hover:text-green-600">
-                What is M-Tag?
-              </Link>
-            </li>
-            <li>
-              <Link href="/mtag-requirements" className="hover:text-green-600">
-                Requirements
-              </Link>
-            </li>
-            <li>
-              <Link href="/how-to-apply" className="hover:text-green-600">
-                How to Apply
-              </Link>
-            </li>
-            <li>
-              <Link href="/centers" className="hover:text-green-600">
-                Centers
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/deadline-enforcement"
-                className="hover:text-green-600"
-              >
-                Deadline & Enforcement
-              </Link>
-            </li>
-            <li>
-              <Link href="/faq" className="hover:text-green-600">
-                FAQs
-              </Link>
-            </li>
-            <li>
-              <Link href="/news-updates" className="hover:text-green-600">
-                News & Alerts
-              </Link>
-            </li>
-            <li>
-              <Link href="/contact" className="hover:text-green-600">
-                Contact
-              </Link>
-            </li>
-          </ul>
+        <div className="mt-8 rounded-xl bg-slate-50 p-4">
+          <Disclaimer compact />
         </div>
-
-        {/* CONTACT INFO */}
-        <div>
-          <h3 className="text-xl font-extrabold mb-4">Support & Contact</h3>
-          <ul className="space-y-3 text-green-800">
-            <li>
-              <strong>Helpline:</strong> 051-111-638-824
-            </li>
-            <li>
-              <strong>Email:</strong> info@mtagislamabad.pk
-            </li>
-            <li>
-              <strong>Hours:</strong> 8 AM – 8 PM (7 Days)
-            </li>
-            <li>
-              <strong>Location:</strong> Excise Office, H-9 Islamabad
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      {/* COPYRIGHT */}
-      <div className="border-t border-green-700 mt-10 pt-4">
-        <p className="text-center text-sm text-gray-300">
-          © {new Date().getFullYear()} MTAG Islamabad Portal. All Rights
-          Reserved.
+        <p className="mt-6 text-center text-xs text-slate-500">
+          © {new Date().getFullYear()} {SITE.name}. Independent information guide.
         </p>
       </div>
     </footer>
   );
-};
-
-export default Footer;
+}

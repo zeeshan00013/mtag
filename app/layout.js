@@ -1,69 +1,44 @@
 import "./globals.css";
-import Navbar from "./components/Navbar";
+import Header from "./components/Header";
 import Footer from "./components/Footer";
+import WhatsAppButton from "./components/WhatsAppButton";
+import JsonLd from "./components/JsonLd";
+import { SITE } from "@/lib/site";
+import { organizationSchema, websiteSchema } from "@/lib/schema";
 
 export const metadata = {
-  title: "MTAG Islamabad – Motorcycle M-Tag Registration Portal 2026",
+  metadataBase: new URL(SITE.url),
+  title: {
+    default: "Online E-Challan Check & M-Tag Guide | Punjab, Islamabad",
+    template: `%s | ${SITE.shortName}`,
+  },
   description:
-    "Get complete information about motorcycle M-Tag registration in Islamabad. Final deadline February 28, 2026. Learn how to apply, required documents, registration centers, FAQs, and latest MTAG enforcement updates.",
-  keywords: [
-    "MTAG Islamabad",
-    "Motorcycle M-Tag Islamabad",
-    "M-Tag registration 2026",
-    "Islamabad bike M-Tag",
-    "How to apply for M-Tag",
-    "M-Tag requirements",
-    "M-Tag deadline 2026",
-    "mtagbikeislamabad.pk",
-  ],
+    "Check e-challan online in Punjab and Islamabad by vehicle number, pay fines, and get M-Tag registration help. Independent, easy guide.",
+  applicationName: SITE.name,
+  verification: { google: SITE.googleSiteVerification },
+  formatDetection: { telephone: false },
+};
 
-  metadataBase: new URL("https://www.mtagbikeislamabad.pk/"),
-
-  openGraph: {
-    title: "MTAG Islamabad – Official Motorcycle M-Tag Registration Guide",
-    description:
-      "Step-by-step instructions for motorcycle M-Tag registration in Islamabad. Avoid fines, verification problems, and enforcement issues.",
-    url: "https://www.mtagbikeislamabad.pk/",
-    siteName: "MTAG Islamabad – Official Portal",
-    images: [
-      {
-        url: "/banner.jpg",
-        width: 1200,
-        height: 630,
-        alt: "MTAG Islamabad Portal",
-      },
-    ],
-    locale: "en_US",
-    type: "website",
-  },
-
-  twitter: {
-    card: "summary_large_image",
-    title: "MTAG Islamabad – Motorcycle Registration Portal 2026",
-    description:
-      "Your complete guide to motorcycle M-Tag registration in Islamabad. Deadline February 28, 2026.",
-    images: ["/banner_1.webp"],
-    site: "@mtagbikeislamabad",
-  },
-
-  alternates: {
-    canonical: "https://www.mtagbikeislamabad.pk/",
-  },
+export const viewport = {
+  themeColor: "#15803d",
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <head>
-        <meta
-          name="google-site-verification"
-          content="atm9feOM2vW5lSxZ-xK7awwBRUk-BBgyfivHnmOEzlg"
-        />
-      </head>
-      <body className="bg-gray-50 text-gray-900">
-        <Navbar />
-        <main className="max-w-6xl mx-auto px-4 py-8">{children}</main>
+    <html lang="en-PK">
+      <body className="bg-slate-50 text-slate-900 antialiased">
+        <JsonLd data={[organizationSchema(), websiteSchema()]} />
+        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-[60] focus:rounded focus:bg-white focus:px-3 focus:py-2">
+          Skip to content
+        </a>
+        <Header />
+        <main id="main" className="mx-auto max-w-6xl px-4 py-6 sm:py-10">
+          {children}
+        </main>
         <Footer />
+        <WhatsAppButton />
       </body>
     </html>
   );
